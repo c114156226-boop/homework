@@ -3,19 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的自我介紹</title>
+    <title>鄭宣廷的個人網站</title>
     <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f4f9; text-align: center; padding: 50px; }
-        .card { background: white; max-width: 500px; margin: 0 auto; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
-        h1 { color: #0078d4; }
-        p { color: #666; line-height: 1.6; font-size: 18px; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Microsoft JhengHei, sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        nav { background: #0078d4; padding: 15px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .nav-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        .logo { color: white; font-size: 22px; font-weight: bold; }
+        .nav-links { display: flex; list-style: none; }
+        .nav-links li { margin-left: 20px; }
+        .nav-links a { color: white; text-decoration: none; font-size: 16px; padding: 5px 10px; border-radius: 4px; transition: 0.3s; }
+        .nav-links a:hover { background: rgba(255,255,255,0.2); }
+        .section { max-width: 1100px; margin: 30px auto; padding: 35px 25px; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        h2 { color: #0078d4; margin-bottom: 20px; border-bottom: 2px solid #0078d4; padding-bottom: 10px; display: inline-block; }
+        .hero { text-align: center; padding: 70px 20px; background: linear-gradient(135deg, #0078d4 0%, #00bcd4 100%); color: white; border-radius: 0 0 20px 20px; }
+        .hero h1 { font-size: 42px; margin-bottom: 10px; }
+        .hero p { font-size: 20px; opacity: 0.9; }
+        .intro-text { font-size: 18px; color: #495057; margin-bottom: 25px; text-align: justify; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .info-card { background: #f1f3f5; padding: 20px; border-radius: 8px; border-left: 4px solid #0078d4; }
+        .info-card h3 { color: #666; margin-bottom: 5px; font-size: 14px; }
+        .info-card p { font-size: 18px; font-weight: bold; color: #111; }
+        .hobby-vertical { display: flex; flex-direction: column; gap: 25px; margin-top: 15px; }
+        .hobby-block { display: flex; align-items: flex-start; gap: 20px; background: #f8f9fa; padding: 20px; border-radius: 8px; border: 1px solid #e9ecef; }
+        .hobby-icon { font-size: 40px; line-height: 1; }
+        .hobby-content h3 { color: #333; margin-bottom: 8px; font-size: 20px; }
+        .hobby-content p { font-size: 16px; color: #555; }
+        .travel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 20px; }
+        .travel-card { border: 1px solid #dee2e6; border-radius: 8px; padding: 20px; transition: 0.3s; background: #fff; }
+        .travel-card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
+        .travel-card h3 { color: #0078d4; margin-bottom: 12px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+        .spot-tag { background: #e3f2fd; color: #0d47a1; font-size: 13px; padding: 3px 8px; border-radius: 4px; font-weight: normal; }
+        .travel-card ul { list-style-position: inside; margin-top: 10px; color: #555; }
+        .travel-card ul li { margin-bottom: 6px; }
+        .contact-list { list-style: none; font-size: 17px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
+        .contact-list li { background: #f8f9fa; padding: 15px; border-radius: 6px; border: 1px solid #e9ecef; }
+        footer { text-align: center; padding: 25px; color: #888; font-size: 14px; margin-top: 60px; border-top: 1px solid #dee2e6; background: #fff; }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>嗨！我是宣廷 🖐️</h1>
-        <p>目前正在使用 Azure 雲端技術與 VS Code 進行遠端開發網頁中！</p>
-        <p>這是我成功架設在微軟 Linux 虛擬機器上的第一個個人網頁。</p>
-    </div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">宣廷的個人空間</div>
+            <ul class="nav-links">
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#interests">個人興趣</a></li>
+                <li><a href="#travel">家鄉景點</a></li>
+                <li><a href="#contact">聯絡資訊</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Hi 我是 鄭宣廷 👋</h1>
+        <p>歡迎來到我的個人網站</p>
+    </header>
+
+    <section id="about" class="section">
+        <h2>📌 關於我 / About Me</h2>
+        <p class="intro-text">
+            大家好，我是鄭宣廷！目前就讀於國立高雄科技大學智慧商務系一年級。我對商業數據與數位科技的結合充滿興趣，平時除了專注於課業上的學習，也喜歡在課餘時間培養不同的生活愛好。我的興趣非常廣泛，其中最熱愛的就是烹飪，很開心能在這裡建置屬於我的第一個雲端個人網站！
+        </p>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>來自城市</h3>
+                <p>台灣 台中市</p>
+            </div>
+            <div class="info-card">
+                <h3>就讀學校</h3>
+                <p>國立高雄科技大學</p>
+            </div>
+            <div class="info-card">
+                <h3>學系年級</h3>
+                <p>智慧商務系 一年級</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="section">
+        <h2>🎨 個人興趣 / Interests</h2>
+        <div class="hobby-vertical">
+            <div class="hobby-block">
+                <div class="hobby-icon">👨‍🍳</div>
+                <div class="hobby-content">
+                    <h3>美味烹飪</h3>
+                    <p>我很享受從挑選食材、備料、到掌控火候的過程。對我來說，料理不僅是填飽肚子，更是一種生活美學與紓壓的方式。未來我希望能在這裡分享更多我親手做的拿手好菜！</p>
+                </div>
+            </div>
+            <div class="hobby-block">
+                <div class="hobby-icon">🎬</div>
+                <div class="hobby-content">
+                    <h3>看電影與追劇</h3>
+                    <p>在閒暇之餘，沉浸在豐富的電影與影集劇情中是我放鬆心靈的最佳管道。無論是充滿張力的劇情片，還是扣人心弦的影集系列，都能帶給我不同的視野與發想。</p>
+                </div>
+            </div>
+            <div class="hobby-block">
+                <div class="hobby-icon">🧶</div>
+                <div class="hobby-content">
+                    <h3>手工編織</h3>
+                    <p>編織是一門需要極大耐心與專注力的手藝。透過雙手將一根根線條交織成實用又精美作品的過程，不僅能讓我靜下心來，看著成品一步步完成，更帶來滿滿的成就感。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="travel" class="section">
+        <h2>🏙️ 台中景點推薦 / Taichung Attractions</h2>
+        <p style="color: #666; margin-bottom: 15px;">身為台中人，為大家推薦幾個來到台中絕對不能錯過的精彩好去處：</p>
+        <div class="travel-grid">
+            <div class="travel-card">
+                <h3>🛍️ 一中街 <span class="spot-tag">美食天堂</span></h3>
+                <p>台中極具代表性的商圈，聚集了無數流行服飾與在地指標性小吃，是饕客的必訪聖地。</p>
+                <ul>
+                    <li><strong>豐原冰</strong>：古早味的清涼消暑首選。</li>
+                    <li><strong>八兩雞排</strong>：外皮酥脆、肉質多汁的必吃美味。</li>
+                </ul>
+            </div>
+            <div class="travel-card">
+                <h3>🦖 國立自然科學博物館 <span class="spot-tag">教育知性</span></h3>
+                <p>簡稱科博館，是一個兼具知性、深度與趣味的教育性質場所，非常適合探索科學奧秘。</p>
+                <ul>
+                    <li><strong>豐富展區</strong>：擁有栩栩如生的恐龍模型與自然生態展示。</li>
+                    <li><strong>植物園</strong>：館區內附設巨大的熱帶雨林溫室植物園，充滿綠意與芬多精。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>✉️ 聯絡資訊 / Contact</h2>
+        <ul class="contact-list">
+            <li>📧 <strong>電子郵件：</strong><br>c114156226@nkust.edu.tw</li>
+            <li>🏫 <strong>校區位置：</strong><br>高雄市燕巢區深中路58號</li>
+            <li>🌐 <strong>GitHub 專頁：</strong><br>github.com/c114156226-boop</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2026 鄭宣廷. Built on Microsoft Azure VM & Nginx.
+    </footer>
+
 </body>
 </html>
